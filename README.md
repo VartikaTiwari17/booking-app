@@ -2,7 +2,7 @@
 
 Frontend implementation of the Figma assignment (login/registration + bookings/availability).
 
-**Live:** https://YOUR-APP.vercel.app
+**Live:** https://booking-app-beige-two.vercel.app
 **Stack:** React, Vite, Tailwind CSS, React Router, lucide-react
 
 ## Run locally
